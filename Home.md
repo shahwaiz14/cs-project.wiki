@@ -1,3 +1,4 @@
+--- Techy Stuff - Issues
 There were two languages that we used to create ScoreDeal.me, HTML and CSS. 
 
 The domain name was acquired using Namecheap and connected with Github pages for 
@@ -15,3 +16,4 @@ folders. Images were also given a separate folder for ease of linking.
 and styling.
 
 HTML has extensive use of div to organize content and make changes easily.
+---
