@@ -1,0 +1,7 @@
+Our web site scoredeal.me is a convenient place to research companies, business model and the company products. Our site allows users to quickly shift through companies and access general company information such as stock prices, company's headquarters, founders/CEO's etc.
+Additionally, users can check the companies flagship products and access basic product information to further their understanding. The plan is to grow the site to incorporate major companies and their products, so that our users can benefit from quick information lookups and real time stock price changes (which we will implement in future iterations of the site). 
+The site can be used not just to lookup company information but also as a place to get recent company news, stock fluctuations, product news and videos, etc which we plan to implement in the future through API’s and databases. In project#3 we had to come up with a vision for the site and create the framework and base for the site using our 3 pillars which are Brands, Categories, Products. 
+We used HTML and CS for the framework and linking of pages (for a total of 14 pages).  We believe that the site can be an important resource for business men, shareholders, tech enthusiasts, interviewers, entrepreneurs and many other demographic groups. We aggregate information and make it easy for our users to navigate our site through simple UI that allows the information to be easily accessible on demand. We are here to help as your source for all company related news.
+
+
+
