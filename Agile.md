@@ -19,4 +19,5 @@ The user stories we based our project on are as follows:
 The difficulty and estimation for this story was quick do to the tutorial made by the TA's for the course. A score of 1 was given, with perfect student engineering time, so no more than a day was needed to setup the host with the repository.
 
 5. Website Should Be Developed With Flask
+
 Python web development with Flask was a new tool for the whole team, so an initial score of three was given. Learning the 
