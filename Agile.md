@@ -7,5 +7,5 @@ We used [planIT poker](http://www.planitpoker.com/) to come up with user stories
 The user stories we based our project on are as follows:
 
 
-
-
+1. Website Should Be Hosted On Digital Ocean
+---
