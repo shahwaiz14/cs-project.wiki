@@ -15,6 +15,7 @@ The user stories we based our project on are as follows:
 3. A user should be able to view a table with a selectable number of instances that are sortable
 
 4. Website Should Be Hosted On Digital Ocean
+
 The difficulty and estimation for this story was quick do to the tutorial made by the TA's for the course. A score of 1 was given, with perfect student engineering time, so no more than a day was needed to setup the host with the repository.
 
 5. Website Should Be Developed With Flask
