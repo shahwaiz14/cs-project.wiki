@@ -9,6 +9,7 @@ We used [planIT poker](http://www.planitpoker.com/) to come up with user stories
 The user stories we based our project on are as follows:
 
 1. A user should be able to navigate to all pages using a navigation bar.
+
 The navigation bar was a bootstrap tool already commonly used for most of the team. Implementing required no more than a day, but would require constant checking across all pages. 
 
 
