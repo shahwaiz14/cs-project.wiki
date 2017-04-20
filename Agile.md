@@ -11,6 +11,7 @@ The user stories we based our project on are as follows:
 1. A user should be able to navigate to all pages using a navigation bar
 
 
+
 2. A user should be able to navigate to an instances sister pages
 
 3. A user should be able to view a table with a selectable number of instances that are sortable
