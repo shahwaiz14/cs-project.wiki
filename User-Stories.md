@@ -36,7 +36,9 @@ Python web development with Flask was a new tool for the whole team, so a few da
 Values for a brands most popular product were found online and hard coded. Data was then displayed in a simple table with various columns most important to the item.
 
 7. Users Should Be Able To See Information About A Company
+
 Values for a company were found online and hard coded in their respective pages
 
 8. Users Should Be Able To See Various Products For Select Categories
+
 Specific items for categories were found online and used for examples of our included categories
