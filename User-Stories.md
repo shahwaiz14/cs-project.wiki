@@ -30,3 +30,13 @@ The difficulty and estimation for this task varied through development and requi
 5. Website Should Be Developed With Flask.
 
 Python web development with Flask was a new tool for the whole team, so a few days was estimated to learn and implement. 
+
+6. User Should Be Able To See Specifications for Popular Products
+
+Values for a brands most popular product were found online and hard coded. Data was then displayed in a simple table with various columns most important to the item.
+
+7. Users Should Be Able To See Information About A Company
+Values for a company were found online and hard coded in their respective pages
+
+8. Users Should Be Able To See Various Products For Select Categories
+Specific items for categories were found online and used for examples of our included categories
