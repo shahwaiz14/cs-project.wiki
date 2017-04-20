@@ -14,7 +14,7 @@ The navigation bar was a bootstrap tool already commonly used for most of the te
 
 2. A user should be able to navigate to an instances sister pages.
 
-Based on our data model, each model instance to be able to navigate to its sister instance. This was a task given to each team member for their assigned pages. Each developer was given a model to write pages for. 
+Based on our data model, each model instance to be able to navigate to its sister instance. This was a task given to each team member for their assigned pages. Each developer was given a model to write pages for. Each Each model type was given their own page style dependent on the developer, but used the same nav bar. 
 
 3. A user should be able to view a table with a selectable number of instances that are sortable.
 
