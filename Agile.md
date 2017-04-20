@@ -8,18 +8,20 @@ We used [planIT poker](http://www.planitpoker.com/) to come up with user stories
 
 The user stories we based our project on are as follows:
 
-1. A user should be able to navigate to all pages using a navigation bar
+1. A user should be able to navigate to all pages using a navigation bar.
 The navigation bar was a bootstrap tool already commonly used for most of the team. Implementing required no more than a day, but would require constant checking across all pages. 
 
 
-2. A user should be able to navigate to an instances sister pages
+2. A user should be able to navigate to an instances sister pages.
 
-3. A user should be able to view a table with a selectable number of instances that are sortable
+Based on our data model, each model instance to be able to navigate to its sister instance. This was a task given to each team member for their assigned pages. Each developer was given a model to write pages for. 
 
-4. Website Should Be Hosted On Digital Ocean
+3. A user should be able to view a table with a selectable number of instances that are sortable.
+
+4. Website Should Be Hosted On Digital Ocean.
 
 The difficulty and estimation for this story was quick do to the tutorial made by the TA's for the course. A score of 1 was given, with perfect student engineering time, so no more than a day was needed to setup the host with the repository.
 
-5. Website Should Be Developed With Flask
+5. Website Should Be Developed With Flask.
 
 Python web development with Flask was a new tool for the whole team, so an initial score of three was given. Learning the 
