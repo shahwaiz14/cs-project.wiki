@@ -1,6 +1,7 @@
 Back-End Using Flask:
 
 We used flask for back-end.
+Templates and static files are stored in subdirectories within the application’s Python source tree, with the names templates and static respectively.We had to put all our HTML files into the templates folder and the CSS, JS, images into the static folder.
 Installation: Type pip install Flask into the terminal.
 Here is how we implemented Flask:
 1. First we imported the flask class. [import Flask]
@@ -10,8 +11,8 @@ Here is how we implemented Flask:
 def apple():
         return render_template('apple.html')
 
-4. Then we had to modify our html files replacing the href's value from a relative address to  <a href="{{ url_for('apple') }}">.
-5. Lastly, we had to run app.py and go to the website to test if it works.
+4. Then we had to modify our html files replacing the href's value from a relative address to  a href="{{ url_for('apple') }}".
+5. Lastly, we had to run app.py and go to the website locally to test if it works.
 
 
 
